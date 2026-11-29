@@ -90,3 +90,22 @@
 .paulista-match-extra{display:flex;align-items:center;flex-direction:column;gap:3px;text-align:center;padding:0 6px 16px;color:#80082e}
 .paulista-match-extra strong{font-size:14px;font-weight:800}
 .paulista-match-extra span{font-size:12px;color:#795967}
+
+/* Cabeçalho responsivo: evita que o botão Boletim caia sobre o conteúdo no celular. */
+@media(max-width:700px){
+ .header{height:76px;flex-wrap:nowrap;gap:9px;padding:0 12px}
+ .header .brand{flex:1 1 auto;min-width:0;gap:8px}
+ .header .brand .ball{width:40px;height:40px}
+ .header .brand strong{font-size:23px}
+ .header .brand small{font-size:8px;letter-spacing:.9px;white-space:nowrap}
+ .header .cta-head{order:2;flex:0 0 auto;min-width:0;margin:0;padding:9px 11px;font-size:12px;white-space:nowrap}
+ .header .mobile-toggle{order:3;flex:0 0 auto;margin:0;padding:4px;font-size:26px}
+ .header .nav{top:76px}
+}
+@media(max-width:360px){
+ .header{gap:6px;padding:0 9px}
+ .header .brand{gap:6px}
+ .header .brand .ball{width:36px;height:36px}
+ .header .brand small{font-size:7px;letter-spacing:.55px}
+ .header .cta-head{font-size:11px;padding:7px 8px}
+}
