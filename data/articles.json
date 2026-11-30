@@ -344,7 +344,7 @@
       {
         "type": "image",
         "src": "assets/foto-reportagem-1793988972386-62rgfi.jpg",
-        "caption": "Ana Claúdia em campo de futebol.",
+        "caption": "Ana Claúdia em campo de futebol. Crédito: acervo pessoal",
         "alt": "79ab7159-f4b5-45c5-bfcc-fbdab40999f9.jpg"
       },
       {
@@ -418,7 +418,7 @@
       {
         "type": "image",
         "src": "assets/foto-reportagem-1793988974261-c4l1hr.jpg",
-        "caption": "Ana Claúdia com bandeira da CBFA.",
+        "caption": "Ana Claúdia com bandeira da CBFA. Crédito: acervo pessoal",
         "alt": "a866eb25-a5d9-42ba-ae65-4d8788451676.jpg"
       },
       {
@@ -484,7 +484,8 @@
     ],
     "published": true,
     "time": "8 min de leitura",
-    "updatedAt": "2026-11-06T18:39:51.367Z"
+    "updatedAt": "2026-11-30T16:38:32.064Z",
+    "imageCaption": "Crédito: acervo pessoal"
   },
   {
     "id": "o-futebol-tambem-e-delas-dar-visibilidade-a-quem-constroi-o-espor",
