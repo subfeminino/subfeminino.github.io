@@ -532,7 +532,7 @@
       {
         "type": "image",
         "src": "assets/foto-reportagem-1793988407800-ozhu7d.jpg",
-        "caption": "Técnica Sabrina Bastos em treinamento com time de base infantil.",
+        "caption": "Técnica Sabrina Bastos em treinamento com time de base infantil. Crédito: acervo pessoal",
         "alt": "e7580c32-c1e6-47ff-af75-281fbb599046.jpg"
       },
       {
@@ -594,7 +594,7 @@
       {
         "type": "image",
         "src": "assets/foto-reportagem-1793988409531-j7d8wm.png",
-        "caption": "Camila Barbosa jogando pelo Bahia.",
+        "caption": "Camila Barbosa jogando pelo Bahia. Crédito: acervo pessoal",
         "alt": "image.png"
       },
       {
@@ -632,7 +632,7 @@
       {
         "type": "image",
         "src": "assets/foto-reportagem-1793988412658-wtn963.jpg",
-        "caption": "Ana Claúdia em campo de futebol.",
+        "caption": "Ana Claúdia em campo de futebol. Crédito: acervo pessoal",
         "alt": "79ab7159-f4b5-45c5-bfcc-fbdab40999f9.jpg"
       },
       {
@@ -676,7 +676,8 @@
     ],
     "published": true,
     "time": "7 min de leitura",
-    "updatedAt": "2026-11-10T19:52:52.137Z"
+    "updatedAt": "2026-11-30T16:39:06.528Z",
+    "imageCaption": "Crédito: acervo pessoal"
   },
   {
     "id": "gabrielle-alves",
