@@ -114,3 +114,11 @@
 .article-page .article-cover{margin:23px 0 29px;padding:0}
 .article-page .article-cover img{display:block;width:100%;height:auto;margin:0;border-radius:23px}
 .article-page .article-cover figcaption{margin:9px 4px 0;color:#f0b6c4;font:400 13px/1.65 var(--sans);text-align:left;overflow-wrap:anywhere}
+
+/* Final do Paulistão Feminino Sub-17 de 2026 — mesma identidade dos cards das semifinais */
+.paulista-final .paulista-final-matches{grid-template-columns:minmax(0,1fr);max-width:850px}
+.paulista-final .paulista-final-summary{max-width:850px;background:#95193d;color:#fff5f1;border:1px solid #cb5a68;border-radius:16px;padding:18px 22px;margin-top:14px}
+.paulista-final .paulista-final-summary strong{font-weight:900;font-size:17px}
+.paulista-final .paulista-final-summary p{font-size:14px;line-height:1.65;margin:9px 0 0;color:#ffe0df}
+.paulista-final .paulista-final-summary a{color:#ffb49a;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:740px){.paulista-final .paulista-final-matches{grid-template-columns:1fr}}
