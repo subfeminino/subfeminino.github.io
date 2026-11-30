@@ -122,3 +122,13 @@
 .paulista-final .paulista-final-summary p{font-size:14px;line-height:1.65;margin:9px 0 0;color:#ffe0df}
 .paulista-final .paulista-final-summary a{color:#ffb49a;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:740px){.paulista-final .paulista-final-matches{grid-template-columns:1fr}}
+
+/* Centraliza exclusivamente a final de 2026, sem alterar os cards das semifinais. */
+.paulista-final .paulista-round-title,
+.paulista-final .paulista-final-matches,
+.paulista-final .paulista-final-summary{
+  width:100%;
+  max-width:850px;
+  margin-left:auto;
+  margin-right:auto;
+}
