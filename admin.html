@@ -86,6 +86,7 @@ footer{text-align:center;color:#795967;font-size:12px;padding:20px}
 <label for="summary">Linha fina / resumo *</label><textarea id="summary" placeholder="Resumo abaixo do título"></textarea>
 <label for="cover">Foto de capa (JPG, PNG ou WebP, até 4 MB)</label><input id="cover" type="file" accept="image/jpeg,image/png,image/webp">
 <input id="imagePath" type="hidden"><img id="coverPreview" class="hidden" alt="Prévia da capa">
+<label for="imageCaption">Legenda da foto principal (opcional)</label><textarea id="imageCaption" rows="2" placeholder="Descreva a foto e informe o crédito, se houver."></textarea><p class="muted">A legenda aparecerá abaixo da imagem apenas quando a matéria for aberta. Ela não será exibida nas chamadas da home.</p>
 <div class="actions" style="margin-top:12px"><button type="button" id="openCoverCrop">✂ Ajustar corte da capa para a home</button><span id="coverCropStatus" class="muted" role="status">Recorte proporcional à home (1,7:1).</span></div>
 <div id="coverCropPanel" class="crop-panel hidden" aria-label="Editor de recorte da foto de capa">
  <h3 style="margin:0 0 5px">Ajustar foto de capa</h3>
@@ -146,4 +147,4 @@ footer{text-align:center;color:#795967;font-size:12px;padding:20px}
 <p id="homeMessage" role="status" aria-live="polite"></p>
 </section></div>
 </main><footer>SUB • Editor de matérias • Hospedagem gratuita GitHub Pages</footer>
-<script src="admin.js?v=20261106-crop1"></script></body></html>
+<script src="admin.js?v=20261130-legenda-foto-principal"></script></body></html>
