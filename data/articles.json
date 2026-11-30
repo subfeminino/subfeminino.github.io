@@ -188,7 +188,7 @@
       {
         "type": "image",
         "src": "assets/foto-reportagem-1793991929050-06sznz.jpg",
-        "caption": "Camila Barbosa jogando pelo São Paulo .",
+        "caption": "Camila Barbosa jogando pelo São Paulo. Crédito: acervo pessoal",
         "alt": "86d1880d-b39d-49c9-b492-e8fd8101e0e9.jpg"
       },
       {
@@ -298,13 +298,14 @@
       {
         "type": "image",
         "src": "assets/foto-reportagem-1793991931020-2njzym.jpg",
-        "caption": "Camila Barbosa em campo.",
+        "caption": "Camila Barbosa em campo. Crédito: acervo pessoal",
         "alt": "bfa57f39-3e98-4a71-a9c8-4eadd97790f5.jpg"
       }
     ],
     "published": true,
     "time": "7 min de leitura",
-    "updatedAt": "2026-11-06T19:05:33.309Z"
+    "updatedAt": "2026-11-30T16:33:03.700Z",
+    "imageCaption": "Crédito: acervo pessoal"
   },
   {
     "id": "o-futebol-de-amputadas-me-ensinou-a-salvar-vidas-a-luta-de-ana-po",
